@@ -1,0 +1,13 @@
+{
+	"admin/services/gpsntp": {
+		"title": "GPS 授时",
+		"order": 60,
+		"action": {
+			"type": "view",
+			"path": "gpsntp/status"
+		},
+		"depends": {
+			"acl": [ "luci-app-gpsntp" ]
+		}
+	}
+}

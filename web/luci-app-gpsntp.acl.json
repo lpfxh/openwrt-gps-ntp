@@ -1,0 +1,15 @@
+{
+	"luci-app-gpsntp": {
+		"description": "Grant access to GPS NTP status and management",
+		"read": {
+			"ubus": {
+				"luci.gpsntp": [ "status" ]
+			}
+		},
+		"write": {
+			"ubus": {
+				"luci.gpsntp": [ "set_gps", "restart" ]
+			}
+		}
+	}
+}
